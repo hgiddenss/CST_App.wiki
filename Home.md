@@ -1,0 +1,5 @@
+Welcome to the CST_App wiki!
+
+The CST_App I have written allows users to control CST_MicrowaveStudio completely from the Matlab command line. This therefore allows full programmatic control of full wave simulations in CST. The code can be used to build complex simulation files which would be difficult to do using the standard CST user interface, allows for multi-objective optimisation using Matlab's built in functions, can be used to import results such as s-parameters, E/H fields and far-fields straight into the matlab workspace (which can be much faster and more convenient compared to always having to save results to text files), and can even be used to plot the simulation setup in a Matlab axes (this allows further manipulation for producing nice figures for publications etc...).
+
+I will try to explain how the code works and how to use the features that I have built.
